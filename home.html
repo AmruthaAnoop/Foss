@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" href="logo-no-background.png" />
+    <link rel="stylesheet" href="home.css" />
+    <title>CodeWise</title>
+  </head>
+  <body>
+    <div class="main">
+      <div class="nav">
+        <div class="leftnav">
+          <div class="logo"></div>
+          <div class="logofont">
+            <h1>CodeWise</h1>
+          </div>
+          <div class="mid-nav">
+            <div class="nav1">
+                <h3>Home</h3>
+            </div>
+            <div class="nav2">
+              <h3 id="features-link">Features</h3>
+            </div>            
+            <div class="nav3" id="dashboard-link">
+              <h3>Dashboard</h3>
+            </div>
+            
+
+        </div>
+        </div>
+    
+        <div class="signuplogin">
+          <div class="signup">
+            <button id="signin">Sign-In</button>
+          </div>
+          <div class="login">
+            <button id="log">Login</button>
+          </div>
+        </div>
+      </div>
+      <div class="mid">
+        <div class="mid-top">
+          <div class="head1">
+            <h1>CodeWise: Smarter Code,</h1>
+          </div>
+          <div class="head2">
+            <h1>Better Collaboration</h1>
+          </div>
+        </div>
+        <div class="mid-bottom">
+          <div class="bot1">
+            <p>
+              CodeWise is an intelligent platform for code analysis,
+              documentation, <br />
+              and collaboration, offering real-time editing, and smart
+              suggestions
+            </p>
+          </div>
+          <div class="bot2">
+            <h3>Analyze. Document. Collaborate – Seamlessly.</h3>
+          </div>
+        </div>
+      </div>
+      <div class="bottom">
+        <div class="search">
+          <input type="search" id="search" placeholder="Search..." />
+        </div>
+      </div>
+    </div>
+    <section>
+      <section id="feature-section">
+        <div class="featuresection">
+          <div class="container">
+            <div class="feature-box">
+              <div class="feature-title">Intelligent Code Assistance</div>
+              <div class="feature-description">
+                Smart code completion, syntax highlighting, and error detection to
+                enhance your productivity.
+              </div>
+            </div>
+            <div class="feature-box">
+              <div class="feature-title">Collaborative Coding</div>
+              <div class="feature-description">
+                Real-time collaboration allowing multiple developers to work together
+                seamlessly.
+              </div>
+            </div>
+            <div class="feature-box">
+              <div class="feature-title">Integrated Learning Resources</div>
+              <div class="feature-description">
+                Access tutorials, documentation, and examples directly within the
+                platform for continuous learning.
+              </div>
+            </div>
+            <div class="feature-box">
+              <div class="feature-title">Project Management Tools</div>
+              <div class="feature-description">
+                Task tracking, version control integration, and automated deployment
+                for streamlined workflows.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>      
+      </div>
+      <script>
+        document.getElementById("features-link").addEventListener("click", () => {
+  document.getElementById("feature-section").scrollIntoView({
+    behavior: "smooth",
+  });
+});
+document.getElementById("dashboard-link").addEventListener("click", () => {
+  window.location.href = "dashboard.html";
+});
+
+      document
+        .getElementById("hero-content__order-button")
+        .addEventListener("click", () => {
+          window.location.href = "info2.html";
+        });
+
+      document.getElementById("signin").addEventListener("click", () => {
+        window.location.href = "info1.html";
+        localStorage.setItem("authMode", "signup");
+      });
+
+      document.getElementById("log").addEventListener("click", () => {
+        window.location.href = "info1.html";
+        localStorage.setItem("authMode", "login");
+      });
+    </script>
+  </body>
+</html>
