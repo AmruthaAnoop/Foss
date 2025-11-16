@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" href="/Screenshot 2025-03-15 001043.png">
+    <link rel="stylesheet" href="/css/index.css" />
+    <!-- Add FontAwesome for icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Audiowide&family=Electrolize&family=Goldman:wght@400;700&family=Orbitron:wght@400..900&family=Press+Start+2P&family=Russo+One&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <title>CodeWise</title>
+  </head>
+  <body>
+    <!-- Navbar -->
+    <div class="nav">
+      <div class="leftnav">
+        <div class="logo"></div>
+        <div class="logofont">
+          <h1>CodeWise</h1>
+        </div>
+        <div class="mid-nav">
+          <a href="#home" class="nav-link">
+            <div class="nav1">
+              <h1>Home</h1>
+            </div>
+          </a>
+          <a href="#feature-section" class="nav-link">
+            <div class="nav2">
+              <h1>Features</h1>
+            </div>
+          </a>
+          <a href="#aboutus-section" class="nav-link">
+            <div class="nav2">
+              <h1>About</h1>
+            </div>
+          </a>
+          <a href="#impact" class="nav-link">
+            <div class="nav2">
+              <h1>Impact</h1>
+            </div>
+          </a>
+          <a href="#contact" class="nav-link">
+            <div class="nav2">
+              <h1>Contact</h1>
+            </div>
+          </a>
+          <a href="dash.html" class="nav-link">
+            <div class="nav3">
+              <h1>Dashboard</h1>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- Add the signuplogin div here -->
+      <div class="signuplogin">
+        <button id="signin">Sign-In</button>
+        <button id="log">Login</button>
+      </div>
+    </div>
+
+    <!-- Home Section -->
+    <section id="home">
+      <div class="home-container">
+        <div class="main">
+          <div class="mid">
+            <div class="mid-top">
+              <div class="head1">
+                <h1>CODEWISE</h1>
+                <!-- Plus Sign SVG -->
+                <svg
+                  class="plus-sign"
+                  width="30"
+                  height="30"
+                  viewBox="0 0 200 200"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <!-- Main Plus Sign Body -->
+                  <rect
+                    x="80"
+                    y="20"
+                    width="40"
+                    height="160"
+                    fill="orange"
+                    stroke="darkorange"
+                    stroke-width="2"
+                    rx="10"
+                    ry="10"
+                  />
+                  <rect
+                    x="20"
+                    y="80"
+                    width="160"
+                    height="40"
+                    fill="orange"
+                    stroke="darkorange"
+                    stroke-width="2"
+                    rx="10"
+                    ry="10"
+                  />
+
+                  <!-- 3D Effect (Shadows and Highlights) -->
+                  <rect
+                    x="80"
+                    y="20"
+                    width="40"
+                    height="160"
+                    fill="rgba(255, 140, 0, 0.3)"
+                    rx="10"
+                    ry="10"
+                  />
+                  <rect
+                    x="20"
+                    y="80"
+                    width="160"
+                    height="40"
+                    fill="rgba(255, 140, 0, 0.3)"
+                    rx="10"
+                    ry="10"
+                  />
+
+                  <!-- Light Reflection -->
+                  <rect
+                    x="85"
+                    y="25"
+                    width="30"
+                    height="150"
+                    fill="rgba(255, 200, 100, 0.2)"
+                    rx="10"
+                    ry="10"
+                  />
+                  <rect
+                    x="25"
+                    y="85"
+                    width="150"
+                    height="30"
+                    fill="rgba(255, 200, 100, 0.2)"
+                    rx="10"
+                    ry="10"
+                  />
+                </svg>
+              </div>
+              <div class="head2">
+                <h2 id="typing-text"></h2>
+              </div>
+            </div>
+            <div class="mid-bottom">
+              <div class="bot1">
+                <p>
+                  CodeWise is an intelligent platform for code analysis,
+                  documentation, <br />
+                  and collaboration, offering real-time editing, and smart
+                  suggestions
+                </p>
+              </div>
+              <div class="bot2">
+                <h3>Analyze. Document. Collaborate – Seamlessly.</h3>
+              </div>
+            </div>
+          </div>
+          <div class="bottom">
+            <!-- Explore button with icon inside a box -->
+            <div class="explore-button">
+              <button id="explore-btn">
+                <div class="icon-box">
+                  <i class="fas fa-rocket"></i>
+                </div>
+                <span>Explore</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brand Discovery Section -->
+    <section id="brand-discovery">
+      <div class="brand-discovery">
+        <!-- Image container added here -->
+        <div class="image-container">
+          <img src="/image/3D Retro Computer (Community)/Retro Computer1.png" alt="Brand Discovery Image">
+        </div>
+        <!-- Heading and text -->
+        <div class="text-content">
+          <h1>
+            <span>Optimize</span>
+            <span>code</span>
+            <span>reviews</span>
+            <span>with</span>
+            <span class="artifact">efficiency</span>,
+            <span class="strategy">collaboration</span>,
+            <span>and</span>
+            <span>precision</span>
+          </h1>
+          <br />
+        </div>
+      </div>
+    </section>
+
+    <!-- Feature Section -->
+    <section id="feature-section">
+      <div class="bento-container">
+        <!-- Box 1: Intelligent Code Assistance -->
+        <div class="bento-box box1">
+          <i class="fas fa-code icon"></i>
+          <div class="feature-title">Intelligent Code Assistance</div>
+          <div class="feature-description">
+            Smart code completion, syntax highlighting, and error detection to
+            enhance your productivity.
+          </div>
+        </div>
+
+        <!-- Box 2: Collaborative Coding -->
+        <div class="bento-box box2">
+          <i class="fas fa-users icon"></i>
+          <div class="feature-title">Collaborative Coding</div>
+          <div class="feature-description">
+            Real-time collaboration allowing multiple developers to work together
+            seamlessly.
+          </div>
+        </div>
+
+        <!-- Box 3: Integrated Learning Resources -->
+        <div class="bento-box box3">
+          <i class="fas fa-book icon"></i>
+          <div class="feature-title">Integrated Learning Resources</div>
+          <div class="feature-description">
+            Access tutorials, documentation, and examples directly within the
+            platform for continuous learning.
+          </div>
+        </div>
+
+        <!-- Box 4: Project Management Tools -->
+        <div class="bento-box box4">
+          <i class="fas fa-tasks icon"></i>
+          <div class="feature-title">Project Management Tools</div>
+          <div class="feature-description">
+            Task tracking, version control integration, and automated deployment
+            for streamlined workflows.
+          </div>
+        </div>
+
+        <!-- Box 5: Customizable Workflows -->
+        <div class="bento-box box5">
+          <i class="fas fa-cogs icon"></i>
+          <div class="feature-title">Customizable Workflows</div>
+          <div class="feature-description">
+            Tailor the platform to your needs with customizable workflows and
+            integrations.
+          </div>
+        </div>
+
+        <!-- Box 6: Advanced Analytics -->
+      </div>
+    </section>
+   
+    <!-- About Us Section -->
+    <section id="aboutus-section" class="about-us-section">
+      <div class="container">
+        <div class="content">
+          <div class="image">
+            <img src="/image/freepik__the-style-is-modern-and-it-is-a-detailed-illustrat__80123.jpeg" alt="About Us Image">
+          </div>
+          <div class="text">
+            <h2>Empowering Developers with Smarter Code Reviews and Collaboration</h2>
+            <p>
+              CodeWise empowers developers to analyze, document, and collaborate
+              on code seamlessly. Upload code or connect GitHub/GitLab, and let
+              our AI-driven tools enhance your workflow.
+            </p>
+            <a href="#" class="more-about-us">
+              MORE ABOUT US
+              <span class="arrow">→</span> <!-- Arrow icon -->
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <!-- Impact Section -->
+    <section id="impact" class="impact-section">
+      <div class="container">
+        <div class="top">
+          <div class="left"></div>
+          <div class="right">
+            <h1>OUR IMPACT<br />IN NUMBERS</h1>
+          </div>
+        </div>
+        <div class="impact-numbers">
+          <div class="number-box">
+            <h2 id="number1">0 +</h2>
+            <p>UPLOADS COMPLETED</p>
+          </div>
+          <div class="number-box">
+            <h2 id="number2">0 +</h2>
+            <p>PROJECTS COMPLETED</p>
+          </div>
+          <div class="number-box">
+            <h2 id="number3">0 +</h2>
+            <p>CONVERSION FOCUSED</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Moving Icons Section -->
+    <section id="moving-icons-section">
+      <div class="moving-icons-container">
+          <div class="moving-icons">
+            <span>SUPPORTS ALL LANGUAGES AND FRAMEWORKS</span>
+            <i class="fab fa-cuttlefish"></i>
+              <i class="fab fa-python"></i> 
+              <i class="fab fa-php"></i> 
+              <i class="fab fa-golang"></i>
+              <i class="fab fa-react"></i> 
+              <!-- Duplicate for seamless looping -->
+              <span>SUPPORTS ALL LANGUAGES AND FRAMEWORKS</span>
+    
+              <i class="fab fa-cuttlefish"></i> 
+              <i class="fab fa-python"></i>
+              <i class="fab fa-php"></i> 
+              <i class="fab fa-golang"></i> 
+              <i class="fab fa-react"></i>
+          </div>
+      </div>
+    </section>
+    <!-- Contact Us Section -->
+    <section id="contact" class="contact-us-section">
+      <!-- Footer Section -->
+    <footer>
+      <div class="footer-content">
+        <!-- Quick Links -->
+        <div class="footer-section">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#dashboard">Dashboard</a></li>
+            <li><a href="#about">About Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Resources -->
+        <div class="footer-section">
+          <h3>Resources</h3>
+          <ul>
+            <li><a href="#documentation">Documentation</a></li>
+            <li><a href="#tutorials">Tutorials</a></li>
+            <li><a href="#blog">Blog</a></li>
+            <li><a href="#support">Support</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Us -->
+        <div class="footer-section">
+          <h3>Contact Us</h3>
+          <ul>
+            <li><a href="mailto:info@codewise.com">info@codewise.com</a></li>
+            <li><a href="tel:+1234567890">+1 (234) 567-890</a></li>
+            <li><a href="#address">123 Code Street, Tech City</a></li>
+          </ul>
+        </div>
+
+        <!-- Social Media -->
+        <div class="footer-section">
+          <h3>Follow Us</h3>
+          <ul>
+            <li><a href="#twitter">Twitter</a></li>
+            <li><a href="#linkedin">LinkedIn</a></li>
+            <li><a href="#github">GitHub</a></li>
+            <li><a href="#youtube">YouTube</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        &copy; 2023 CodeWise. All rights reserved. |
+        <a href="#privacy">Privacy Policy</a> |
+        <a href="#terms">Terms of Service</a>
+      </div>
+      <div class="footer-brand">CODEWISE</div>
+    </footer>
+
+  
+    </section>
+
+     <script>
+      // Ensure the page starts from the top on reload
+      window.onload = function () {
+        window.scrollTo(0, 0);
+      };
+
+      // Smooth scrolling for all navigation links
+      document.querySelectorAll(".nav-link").forEach((link) => {
+        link.addEventListener("click", function (e) {
+          const targetId = this.getAttribute("href"); // Get the target section ID
+          if (targetId.startsWith("#")) {
+            // Check if it's an internal link
+            e.preventDefault(); // Prevent default anchor behavior
+            document.querySelector(targetId).scrollIntoView({
+              behavior: "smooth", // Smooth scroll
+            });
+          }
+          // External links (e.g., dashboard.html) will work as usual
+        });
+      });
+
+      // Function to check if an element is in the viewport
+      function isInViewport(element) {
+        const rect = element.getBoundingClientRect();
+        return (
+          rect.top >= 0 &&
+          rect.left >= 0 &&
+          rect.bottom <=
+            (window.innerHeight || document.documentElement.clientHeight) &&
+          rect.right <= (window.innerWidth || document.documentElement.clientWidth)
+        );
+      }
+
+      // Function to animate words
+      function animateWords() {
+        const brandDiscoverySection = document.getElementById("brand-discovery");
+        if (isInViewport(brandDiscoverySection)) {
+          const words = document.querySelectorAll("#brand-discovery span");
+          words.forEach((word, index) => {
+            setTimeout(() => {
+              word.classList.add("visible");
+            }, index * 300); // Delay each word by 200ms
+          });
+          // Remove the event listener after animation is triggered
+          window.removeEventListener("scroll", animateWords);
+        }
+      }
+
+      // Add scroll event listener
+      window.addEventListener("scroll", animateWords);
+
+      // Toggle description visibility on Bento box click
+      document.querySelectorAll(".bento-box").forEach((box) => {
+        box.addEventListener("click", function () {
+          this.classList.toggle("active"); // Toggle the active class
+        });
+      });
+
+      // Function to animate numbers with a flipping effect
+      function animateNumbers(targetId, finalNumber, duration) {
+        const element = document.getElementById(targetId);
+        let startNumber = 0;
+        const increment = finalNumber / (duration / 16); // Divide by 16ms (approx. frame time)
+
+        function updateNumber() {
+          if (startNumber < finalNumber) {
+            startNumber += increment;
+            element.textContent = Math.floor(startNumber); // Update the number
+            requestAnimationFrame(updateNumber); // Continue the animation
+          } else {
+            element.textContent = finalNumber; // Ensure it stops at the final number
+          }
+        }
+
+        // Start the animation
+        updateNumber();
+      }
+
+      // Function to trigger the number animation when the impact section is in view
+      function triggerNumberAnimation(entries, observer) {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            // Start the number animations
+            animateNumbers("number1", 100, 2000); // Animate to 200 in 2 seconds
+            animateNumbers("number2", 200, 2000); // Animate to 200 in 2 seconds
+            animateNumbers("number3", 100, 2000); // Animate to 100 in 2 seconds
+
+            // Stop observing after the animation starts
+            observer.unobserve(entry.target);
+          }
+        });
+      }
+
+      // Set up the IntersectionObserver
+      const impactSection = document.getElementById("impact");
+      const options = {
+        root: null, // Use the viewport as the root
+        threshold: 0.5, // Trigger when 50% of the section is visible
+      };
+
+      const observer = new IntersectionObserver(triggerNumberAnimation, options);
+
+      // Start observing the impact section
+      observer.observe(impactSection);
+
+      // Function to create a continuous typing animation
+      function typeText(element, text, delay = 100) {
+        let index = 0;
+        let isDeleting = false;
+
+        function type() {
+          const currentText = text.substring(0, index);
+
+          element.textContent = currentText;
+
+          if (!isDeleting) {
+            // Typing phase
+            if (index < text.length) {
+              index++;
+              setTimeout(type, delay);
+            } else {
+              // Switch to deleting phase after a pause
+              isDeleting = true;
+              setTimeout(type, 1000); // Pause before deleting
+            }
+          } else {
+            // Deleting phase
+            if (index > 0) {
+              index--;
+              setTimeout(type, delay / 2); // Delete faster than typing
+            } else {
+              // Switch back to typing phase
+              isDeleting = false;
+              setTimeout(type, 500); // Pause before restarting
+            }
+          }
+        }
+
+        type(); // Start the animation
+      }
+
+      // Get the element and start the animation
+      const typingText = document.getElementById("typing-text");
+      typeText(typingText, "Smarter Code, Better Collaboration");
+      // Function to duplicate icons for seamless looping
+function duplicateIcons() {
+    const movingIconsContainer = document.querySelector('.moving-icons');
+    const icons = movingIconsContainer.innerHTML;
+    movingIconsContainer.innerHTML = icons + icons; // Duplicate the content
+}
+
+// Call the function to duplicate icons
+duplicateIcons();
+
+// Optional: Adjust animation speed dynamically
+const movingIcons = document.querySelector
+    </script>
+  </body>
+</html>

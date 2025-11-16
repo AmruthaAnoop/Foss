@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Code Dashboard</title>
+
+  <link rel="stylesheet" href="/css/dash.css" />
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Audiowide&family=Electrolize&family=Goldman:wght@400;700&family=Orbitron:wght@400..900&family=Press+Start+2P&family=Russo+One&display=swap"
+    rel="stylesheet"
+  />
+</head>
+<body>
+    <!-- Navbar -->
+  <div class="navbar">
+    <div class="navbar-brand">
+      <h2>Codewise</h2>
+    </div>
+   
+    <div class="navbar-stats">
+      <!-- Search Box -->
+      <div class="search-container">
+        <input type="text" id="searchInput" placeholder="Search..." />
+        <button onclick="performSearch()">
+          <i class="fas fa-search"></i> <!-- Search Icon -->
+        </button>
+      </div>
+      <!-- Date Box -->
+      <div class="date-box">
+        Tue, 6 Apr 2022
+      </div>
+    </div>
+    <div class="navbar-actions">
+      <!-- Help Center (Achievement Icon) -->
+      <button class="help-center">
+        <i class="fas fa-trophy"></i> <!-- Achievement Icon -->
+      </button>
+      <!-- Settings (Notification Icon) -->
+      <button class="settings">
+        <i class="fas fa-bell"></i> <!-- Notification Icon -->
+      </button>
+      <!-- Logout (Profile Icon) -->
+      <button class="logout">
+        <i class="fas fa-user"></i> <!-- Profile Icon -->
+      </button>
+    </div>
+  </div>
+
+  <!-- Main Container for Sidebar and Content -->
+  <div class="main-container">
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <h2>Dashboard</h2>
+        <div class="orange-box">
+          <!-- Login Button with Icon -->
+        </div>
+        <a onclick="showSection('upload')">
+          <i class="fas fa-upload"></i> Upload Code
+        </a>
+        <a onclick="showSection('previewSection')">
+          <i class="fas fa-eye"></i> Preview
+        </a>
+        <a onclick="showSection('rename')">
+          <i class="fas fa-pencil-alt"></i> Rename
+        </a>
+        <a onclick="showSection('collaboration')">
+          <i class="fas fa-users"></i> Collaboration
+        </a>
+        <a onclick="showSection('version')">
+          <i class="fas fa-code-branch"></i> Version Control
+        </a>
+        <div class="setting">
+          <div class="settings-box">
+            <i class="fas fa-cog"></i>
+            <span>Settings</span>
+          </div>
+          <div class="logout-box" onclick="alert('Logout')">
+            <i class="fas fa-sign-out-alt"></i>
+            <span>Logout</span>
+          </div>
+        </div>
+      </div>
+    <!-- Content -->
+    <div class="content">
+      <!-- Upload Code Section -->
+      <div id="upload" class="section active">
+        <h1>Code Insight: Analyze, Document, Collaborate</h1>
+        <div class="upload">
+          <div class="upload-head">
+            <h3>Upload</h3>
+          </div>
+          <div class="codeupload">
+            <label for="fileInput">Upload File:</label>
+            <div class="file">
+              <input type="file" id="fileInput" accept=".js" />
+            </div>
+          </div>
+          <div class="gitupload">
+            <label for="githubUrl">GitHub Repository URL:</label>
+            <input type="text" id="githubUrl" placeholder="Enter GitHub Repo URL" />
+          </div>
+          <div class="submitbutton">
+            <button id="submitbutton" onclick="connectRepo()">
+              Connect
+            </button>
+          </div>
+        </div>
+        <div class="bottom-con">
+          <div class="description">
+          </div>
+          <div class="descriptiondisplaybox">
+            <textarea id="descriptiondisplay" placeholder="Description of your code..." readonly></textarea>
+          </div>
+        </div>
+      </div>
+
+      <!-- Other Sections -->
+      <div id="previewSection" class="section">
+        <h3>Code Preview</h3>
+        <textarea id="codeDisplay" placeholder="Your code will appear here..." readonly></textarea>
+        <button>Generate</button>
+      </div>
+
+      <div id="rename" class="section">
+        <h1>Rename Suggestions</h1>
+        <p>Suggest better names for variables and functions.</p>
+        <button onclick="suggestNames()">Suggest Names</button>
+      </div>
+
+      <div id="collaboration" class="section">
+        <h1>Real-Time Collaboration</h1>
+        <p>Invite team members to edit code in real-time.</p>
+        <button onclick="inviteCollaborators()">Invite</button>
+
+        <!-- GitHub-like Contribution Calendar -->
+      </div>
+
+      <div id="version" class="section">
+        <h1>Version Control</h1>
+        <p>Connect to GitHub or GitLab repositories.</p>
+        <button onclick="connectVersionControl()">Connect</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function showSection(id) {
+      document.querySelectorAll('.section').forEach(section => {
+        section.classList.remove('active');
+      });
+      document.getElementById(id).classList.add('active');
+    }
+
+    function uploadFile() {
+      const fileInput = document.getElementById('fileInput');
+      const codeDisplay = document.getElementById('codeDisplay');
+      const descriptionDisplay = document.getElementById('descriptiondisplay');
+
+      if (fileInput.files.length > 0) {
+        const file = fileInput.files[0];
+        const reader = new FileReader();
+
+        reader.onload = function (e) {
+          codeDisplay.value = e.target.result;
+          descriptionDisplay.value = `Uploaded file: ${file.name}`;
+          alert(`File uploaded: ${file.name}`);
+        };
+
+        reader.readAsText(file);
+      } else {
+        alert('Please select a file to upload.');
+      }
+    }
+
+    function connectRepo() {
+      const githubUrl = document.getElementById('githubUrl').value;
+      const codeDisplay = document.getElementById('codeDisplay');
+      const descriptionDisplay = document.getElementById('descriptiondisplay');
+
+      if (githubUrl) {
+        codeDisplay.value = `// Simulated code from GitHub repository: ${githubUrl}`;
+        descriptionDisplay.value = `Connected to GitHub repository: ${githubUrl}`;
+        alert(`Connected to GitHub repository: ${githubUrl}`);
+      } else {
+        alert('Please enter a valid GitHub repository URL.');
+      }
+    }
+
+    function performSearch() {
+      const searchTerm = document.getElementById('searchInput').value;
+      if (searchTerm) {
+        alert(`Searching for: ${searchTerm}`);
+      } else {
+        alert('Please enter a search term.');
+      }
+    }
+
+    function suggestNames() {
+      const codeDisplay = document.getElementById('codeDisplay').value;
+      if (codeDisplay) {
+        const renamedCode = codeDisplay
+          .replace(/let\s+(\w+)/g, 'let improved_$1')
+          .replace(/function\s+(\w+)/g, 'function better_$1');
+        document.getElementById('codeDisplay').value = renamedCode;
+        alert('Renaming suggestions applied!');
+      } else {
+        alert('Please upload or connect a file first.');
+      }
+    }
+
+    function inviteCollaborators() {
+      const collaboratorEmail = prompt('Enter collaborator email:');
+      if (collaboratorEmail) {
+        alert(`Invitation sent to: ${collaboratorEmail}`);
+      } else {
+        alert('Please enter a valid email address.');
+      }
+    }
+
+    function connectVersionControl() {
+      const repoUrl = prompt('Enter GitHub/GitLab repository URL:');
+      if (repoUrl) {
+        alert(`Connected to repository: ${repoUrl}`);
+      } else {
+        alert('Please enter a valid repository URL.');
+      }
+    }
+
+    document.getElementById('fileInput').addEventListener('change', uploadFile);
+    document.getElementById('submitbutton').addEventListener('click', connectRepo);
+    document.querySelector('#rename button').addEventListener('click', suggestNames);
+    document.querySelector('#collaboration button').addEventListener('click', inviteCollaborators);
+    document.querySelector('#version button').addEventListener('click', connectVersionControl);
+
+    document.getElementById('homeLink').addEventListener('click', function () {
+      document.querySelectorAll('.nav-links a').forEach(link => {
+        link.classList.remove('active');
+      });
+      this.classList.add('active');
+    });
+  </script>
+</body>
+</html>
